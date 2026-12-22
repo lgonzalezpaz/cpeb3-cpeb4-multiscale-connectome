@@ -1,0 +1,57 @@
+{
+  "title": "Multiscale Connectome-Based Modeling of CPEB3 and CPEB4 Dysregulation in Non-Epileptic and Epileptic Autism Phenotypes (Code, Data, and Reproducibility Package)",
+  "upload_type": "software",
+  "description": "Complete open-source computational framework, processed empirical neuroimaging-transcriptomics data (Allen Human Brain Atlas + Hagmann/TVB DTI connectome), simulation outputs, and figure-generation scripts for multiscale connectome modeling of CPEB3 and CPEB4 dysregulation across non-epileptic and epileptic autism phenotypes.",
+  "license": "MIT",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Gonz\u00e1lez-Paz, Lenin",
+      "affiliation": "Centro de Biomodelado Molecular (CBM), IVIC, Venezuela"
+    },
+    {
+      "name": "Alvarado, Ysa\u00edas J.",
+      "affiliation": "Centro de Biomodelado Molecular (CBM), IVIC, Venezuela"
+    },
+    {
+      "name": "Delgado, Ariana",
+      "affiliation": "CBM-IVIC, Venezuela"
+    },
+    {
+      "name": "Cardozo-Urdaneta, Arlene",
+      "affiliation": "CBM-IVIC, Venezuela"
+    },
+    {
+      "name": "Lossada, Carla",
+      "affiliation": "Hospital Universitario de Maracaibo (SAHUM), Venezuela"
+    },
+    {
+      "name": "Quintero, M\u00e1ximo",
+      "affiliation": "Universidad de M\u00e1laga, Spain"
+    },
+    {
+      "name": "Marrero-Ponce, Yovanni",
+      "affiliation": "Universidad San Francisco de Quito, Ecuador"
+    },
+    {
+      "name": "Mart\u00ednez-R\u00edos, F\u00e9lix",
+      "affiliation": "Universidad Panamericana, Mexico"
+    },
+    {
+      "name": "Perez-Castillo, Yaneirys",
+      "affiliation": "Universidad de Las Am\u00e9ricas, Ecuador"
+    }
+  ],
+  "keywords": [
+    "autism spectrum disorder",
+    "epilepsy",
+    "CPEB3",
+    "CPEB4",
+    "whole-brain modeling",
+    "Jansen-Rit",
+    "Wendling",
+    "Allen Human Brain Atlas",
+    "simulation-based inference",
+    "reproducible neuroscience"
+  ]
+}

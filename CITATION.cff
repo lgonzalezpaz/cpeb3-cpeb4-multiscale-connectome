@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, processed data, or multiscale connectome framework, please cite it as below."
+title: "Multiscale Connectome-Based Modeling of CPEB3 and CPEB4 Dysregulation in Non-Epileptic and Epileptic Autism Phenotypes"
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+authors:
+  - family-names: González-Paz
+    given-names: Lenin
+    affiliation: "Centro de Biomodelado Molecular (CBM), Instituto Venezolano de Investigaciones Científicas (IVIC), Maracaibo, Zulia, Venezuela"
+  - family-names: Alvarado
+    given-names: Ysaías J.
+    affiliation: "Centro de Biomodelado Molecular (CBM), Instituto Venezolano de Investigaciones Científicas (IVIC), Maracaibo, Zulia, Venezuela"
+  - family-names: Delgado
+    given-names: Ariana
+  - family-names: Cardozo-Urdaneta
+    given-names: Arlene
+  - family-names: Lossada
+    given-names: Carla
+  - family-names: Quintero
+    given-names: Máximo
+  - family-names: Marrero-Ponce
+    given-names: Yovanni
+  - family-names: Martínez-Ríos
+    given-names: Félix
+  - family-names: Perez-Castillo
+    given-names: Yaneirys
+keywords:
+  - autism spectrum disorder
+  - developmental and epileptic encephalopathies
+  - CPEB3
+  - CPEB4
+  - whole-brain connectome modeling
+  - bifurcation analysis
+  - aperiodic 1/f EEG
+  - simulation-based inference
