@@ -6,40 +6,33 @@
   "version": "1.0.0",
   "creators": [
     {
-      "name": "Gonz\u00e1lez-Paz, Lenin",
-      "affiliation": "Centro de Biomodelado Molecular (CBM), IVIC, Venezuela"
-    },
-    {
-      "name": "Alvarado, Ysa\u00edas J.",
-      "affiliation": "Centro de Biomodelado Molecular (CBM), IVIC, Venezuela"
+      "name": "Alvarado, Ysaías J.",
+      "affiliation": "Instituto Venezolano de Investigaciones Científicas (IVIC), Centro de Biomedicina Molecular (CBM), Maracaibo, Zulia, Venezuela",
+      "orcid": "0000-0002-2709-409X"
     },
     {
       "name": "Delgado, Ariana",
-      "affiliation": "CBM-IVIC, Venezuela"
+      "affiliation": "Instituto Venezolano de Investigaciones Científicas (IVIC), Centro de Biomedicina Molecular (CBM), Maracaibo, Zulia, Venezuela",
+      "orcid": "0000-0003-2426-779X"
     },
     {
       "name": "Cardozo-Urdaneta, Arlene",
-      "affiliation": "CBM-IVIC, Venezuela"
+      "affiliation": "Instituto Venezolano de Investigaciones Científicas (IVIC), Centro de Biomedicina Molecular (CBM), Maracaibo, Zulia, Venezuela",
+      "orcid": "0009-0009-7400-2950"
     },
     {
       "name": "Lossada, Carla",
-      "affiliation": "Hospital Universitario de Maracaibo (SAHUM), Venezuela"
+      "affiliation": "Instituto Venezolano de Investigaciones Científicas (IVIC), Centro de Biomedicina Molecular (CBM), Maracaibo, Zulia, Venezuela",
+      "orcid": "0000-0003-3346-7101"
     },
     {
-      "name": "Quintero, M\u00e1ximo",
-      "affiliation": "Universidad de M\u00e1laga, Spain"
+      "name": "Quintero, Máximo",
+      "affiliation": "Servicio Autónomo Hospital Universitario de Maracaibo (SAHUM), Servicio de Neurología; Universidad del Zulia, Facultad de Medicina, Maracaibo, Zulia, Venezuela"
     },
     {
-      "name": "Marrero-Ponce, Yovanni",
-      "affiliation": "Universidad San Francisco de Quito, Ecuador"
-    },
-    {
-      "name": "Mart\u00ednez-R\u00edos, F\u00e9lix",
-      "affiliation": "Universidad Panamericana, Mexico"
-    },
-    {
-      "name": "Perez-Castillo, Yaneirys",
-      "affiliation": "Universidad de Las Am\u00e9ricas, Ecuador"
+      "name": "González-Paz, Lenin",
+      "affiliation": "Instituto Venezolano de Investigaciones Científicas (IVIC), Centro de Biomedicina Molecular (CBM), Maracaibo, Zulia, Venezuela",
+      "orcid": "0000-0003-0023-7342"
     }
   ],
   "keywords": [
